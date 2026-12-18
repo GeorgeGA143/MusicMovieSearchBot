@@ -1,0 +1,11 @@
+.venv
+*.pyc
+*.pyo
+.env
+.bot-data/
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.vscode/
+/telegram-bot-api/

@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram MMSearchBot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%f
+Environment=BOT_MODE=cloud
+ExecStart="%f/.venv/bin/python" main.py --mode ${BOT_MODE}
+Restart=on-failure
+RestartSec=15
+UMask=0077
+
+[Install]
+WantedBy=default.target
